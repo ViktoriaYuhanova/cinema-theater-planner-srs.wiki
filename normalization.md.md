@@ -1,0 +1,1 @@
+![ER-диаграмма](https://raw.githubusercontent.com/ViktoriaYuhanova/cinema-theater-planner-srs/main/docs/database/er_diagram.png)
